@@ -1,0 +1,6 @@
+# Mac Intel : PyTorch s'arrête à 2.2.2, qui demande numpy < 2.
+torch==2.2.2
+numpy<2
+mediapipe==0.10.21  # dernière version avec un wheel Mac Intel
+ursina
+sentencepiece==0.2.0  # dépendance de mediapipe : version avec wheel Mac Intel (évite une compilation)
